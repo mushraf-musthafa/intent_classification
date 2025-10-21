@@ -166,8 +166,8 @@ It evaluates each conversation against natural-language *verbalizers* representi
 ## 🧾 Quick Start
 
 ```bash
-git clone https://github.com/msrf007/intent_classification.git
-cd intent_project
+git clone https://github.com/mushraf-musthafa/intent_classification.git
+cd intent_classification
 pip install -r requirements.txt
 python intent_classifier.py sample_conversations.json output_results.json output_results.csv
 ```
