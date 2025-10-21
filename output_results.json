@@ -1,0 +1,152 @@
+[
+  {
+    "conversation_id": "conv_001",
+    "predicted_intent": "Pricing Negotiation",
+    "score": 0.9854,
+    "rationale": "The conversation suggests discussing budget or cost, indicating the customer’s intent is pricing negotiation."
+  },
+  {
+    "conversation_id": "conv_002",
+    "predicted_intent": "Book Appointment",
+    "score": 0.9957,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_003",
+    "predicted_intent": "Book Appointment",
+    "score": 0.9923,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_004",
+    "predicted_intent": "Support Request",
+    "score": 0.7364,
+    "rationale": "The conversation suggests reporting a problem or issue, indicating the customer’s intent is support request."
+  },
+  {
+    "conversation_id": "conv_005",
+    "predicted_intent": "Book Appointment",
+    "score": 0.7512,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_006",
+    "predicted_intent": "Book Appointment",
+    "score": 0.9958,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_007",
+    "predicted_intent": "Book Appointment",
+    "score": 0.8995,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_008",
+    "predicted_intent": "Book Appointment",
+    "score": 0.9916,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_009",
+    "predicted_intent": "Product Inquiry",
+    "score": 0.9477,
+    "rationale": "The conversation suggests asking for product information, indicating the customer’s intent is product inquiry."
+  },
+  {
+    "conversation_id": "conv_010",
+    "predicted_intent": "Support Request",
+    "score": 0.9098,
+    "rationale": "The conversation suggests requesting technical help or support, indicating the customer’s intent is support request."
+  },
+  {
+    "conversation_id": "conv_011",
+    "predicted_intent": "Follow-Up",
+    "score": 0.8357,
+    "rationale": "The conversation suggests continuing the conversation without a decision, indicating the customer’s intent is follow-up."
+  },
+  {
+    "conversation_id": "conv_012",
+    "predicted_intent": "Product Inquiry",
+    "score": 0.8332,
+    "rationale": "The conversation suggests asking for product information, indicating the customer’s intent is product inquiry."
+  },
+  {
+    "conversation_id": "conv_013",
+    "predicted_intent": "Product Inquiry",
+    "score": 0.9706,
+    "rationale": "The conversation suggests asking for product information, indicating the customer’s intent is product inquiry."
+  },
+  {
+    "conversation_id": "conv_014",
+    "predicted_intent": "Book Appointment",
+    "score": 0.8904,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_015",
+    "predicted_intent": "Follow-Up",
+    "score": 0.9915,
+    "rationale": "The conversation suggests checking in later, indicating the customer’s intent is follow-up."
+  },
+  {
+    "conversation_id": "conv_016",
+    "predicted_intent": "Book Appointment",
+    "score": 0.97,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_017",
+    "predicted_intent": "Book Appointment",
+    "score": 0.9523,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_018",
+    "predicted_intent": "Pricing Negotiation",
+    "score": 0.8376,
+    "rationale": "The conversation suggests negotiating on price, indicating the customer’s intent is pricing negotiation."
+  },
+  {
+    "conversation_id": "conv_019",
+    "predicted_intent": "Book Appointment",
+    "score": 0.8564,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_020",
+    "predicted_intent": "Book Appointment",
+    "score": 0.953,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_021",
+    "predicted_intent": "Book Appointment",
+    "score": 0.9795,
+    "rationale": "The conversation suggests confirming a viewing, indicating the customer’s intent is book appointment."
+  },
+  {
+    "conversation_id": "conv_022",
+    "predicted_intent": "Product Inquiry",
+    "score": 0.5463,
+    "rationale": "The conversation suggests expressing interest in a product, indicating the customer’s intent is product inquiry."
+  },
+  {
+    "conversation_id": "conv_023",
+    "predicted_intent": "Follow-Up",
+    "score": 0.9034,
+    "rationale": "The conversation suggests checking in later, indicating the customer’s intent is follow-up."
+  },
+  {
+    "conversation_id": "conv_024",
+    "predicted_intent": "Support Request",
+    "score": 0.7029,
+    "rationale": "The conversation suggests reporting a problem or issue, indicating the customer’s intent is support request."
+  },
+  {
+    "conversation_id": "conv_025",
+    "predicted_intent": "Pricing Negotiation",
+    "score": 0.8939,
+    "rationale": "The conversation suggests discussing budget or cost, indicating the customer’s intent is pricing negotiation."
+  }
+]

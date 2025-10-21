@@ -1,0 +1,203 @@
+[
+  {
+    "conversation_id": "conv_001",
+    "messages": [
+      {"sender": "user", "text": "Hi, I'm looking for a 2BHK in Dubai"},
+      {"sender": "agent", "text": "Great! Any specific area in mind?"},
+      {"sender": "user", "text": "Preferably Marina or JVC"},
+      {"sender": "agent", "text": "What's your budget?"},
+      {"sender": "user", "text": "Max 120k. Can we do a site visit this week?"}
+    ]
+  },
+  {
+    "conversation_id": "conv_002",
+    "messages": [
+      {"sender": "user", "text": "Can you share more details about the X500 model?"},
+      {"sender": "agent", "text": "Sure. What specs do you care about?"},
+      {"sender": "user", "text": "Battery life and camera, mainly."}
+    ]
+  },
+  {
+    "conversation_id": "conv_003",
+    "messages": [
+      {"sender": "user", "text": "Is there any discount available if I buy two units?"},
+      {"sender": "agent", "text": "We can discuss that. What’s your target budget?"},
+      {"sender": "user", "text": "I was hoping for at least 10% off the listed price."}
+    ]
+  },
+  {
+    "conversation_id": "conv_004",
+    "messages": [
+      {"sender": "user", "text": "The washing machine I bought last week isn’t working properly"},
+      {"sender": "agent", "text": "Sorry to hear that. What seems to be the issue?"},
+      {"sender": "user", "text": "It’s not spinning even after multiple resets."}
+    ]
+  },
+  {
+    "conversation_id": "conv_005",
+    "messages": [
+      {"sender": "user", "text": "Thanks for sending the brochure. I’ll get back next week."},
+      {"sender": "agent", "text": "Sure! Let me know when you're ready."}
+    ]
+  },
+  {
+    "conversation_id": "conv_006",
+    "messages": [
+      {"sender": "user", "text": "Can you check if my insurance policy has expired?"},
+      {"sender": "agent", "text": "Let me verify that for you. Please share your policy number."},
+      {"sender": "user", "text": "Here’s the number: POL12345."}
+    ]
+  },
+  {
+    "conversation_id": "conv_007",
+    "messages": [
+      {"sender": "user", "text": "What’s the EMI option for this car model?"},
+      {"sender": "agent", "text": "We have 12, 24, and 36-month options."},
+      {"sender": "user", "text": "I’ll go with 24 months. Can we schedule a test drive?"}
+    ]
+  },
+  {
+    "conversation_id": "conv_008",
+    "messages": [
+      {"sender": "user", "text": "Do you have the XL size in blue available?"},
+      {"sender": "agent", "text": "Let me check… yes, it’s in stock."},
+      {"sender": "user", "text": "Perfect, I’ll order it today."}
+    ]
+  },
+  {
+    "conversation_id": "conv_009",
+    "messages": [
+      {"sender": "user", "text": "Hi, the payment link you sent isn’t working."},
+      {"sender": "agent", "text": "I’m sorry about that. Let me resend it."},
+      {"sender": "user", "text": "Got it, thanks!"}
+    ]
+  },
+  {
+    "conversation_id": "conv_010",
+    "messages": [
+      {"sender": "user", "text": "Can you arrange a demo for your CRM software?"},
+      {"sender": "agent", "text": "Sure, when would you like to schedule it?"},
+      {"sender": "user", "text": "Tomorrow afternoon would be great."}
+    ]
+  },
+  {
+    "conversation_id": "conv_011",
+    "messages": [
+      {"sender": "user", "text": "I bought a laptop from your store yesterday and it won’t turn on."},
+      {"sender": "agent", "text": "Did you try connecting the charger?"},
+      {"sender": "user", "text": "Yes, still no luck."}
+    ]
+  },
+  {
+    "conversation_id": "conv_012",
+    "messages": [
+      {"sender": "user", "text": "Is your winter collection available in stores now?"},
+      {"sender": "agent", "text": "Yes, all outlets have them."},
+      {"sender": "user", "text": "Great, I’ll visit tomorrow."}
+    ]
+  },
+  {
+    "conversation_id": "conv_013",
+    "messages": [
+      {"sender": "user", "text": "What’s the price difference between the basic and premium plan?"},
+      {"sender": "agent", "text": "Premium is $20 more per month."},
+      {"sender": "user", "text": "Can you offer any discount if I pay yearly?"}
+    ]
+  },
+  {
+    "conversation_id": "conv_014",
+    "messages": [
+      {"sender": "user", "text": "I didn’t receive my order confirmation email."},
+      {"sender": "agent", "text": "Let me check your order status."},
+      {"sender": "user", "text": "Thanks, please resend it if possible."}
+    ]
+  },
+  {
+    "conversation_id": "conv_015",
+    "messages": [
+      {"sender": "user", "text": "When is the next available slot for a health check-up?"},
+      {"sender": "agent", "text": "Tomorrow 10am or Friday 4pm are open."},
+      {"sender": "user", "text": "Book me for Friday, please."}
+    ]
+  },
+  {
+    "conversation_id": "conv_016",
+    "messages": [
+      {"sender": "user", "text": "Can you tell me about your return policy?"},
+      {"sender": "agent", "text": "Returns are accepted within 14 days with receipt."},
+      {"sender": "user", "text": "Okay, thanks!"}
+    ]
+  },
+  {
+    "conversation_id": "conv_017",
+    "messages": [
+      {"sender": "user", "text": "I’m interested in your business analytics course."},
+      {"sender": "agent", "text": "We have batches starting next week."},
+      {"sender": "user", "text": "Can I enroll now?"}
+    ]
+  },
+  {
+    "conversation_id": "conv_018",
+    "messages": [
+      {"sender": "user", "text": "Can we meet on site to finalize the rental agreement?"},
+      {"sender": "agent", "text": "Yes, Thursday 11am works."},
+      {"sender": "user", "text": "Perfect, see you then."}
+    ]
+  },
+  {
+    "conversation_id": "conv_019",
+    "messages": [
+      {"sender": "user", "text": "Do you offer extended warranty for refrigerators?"},
+      {"sender": "agent", "text": "Yes, for an extra $50 per year."},
+      {"sender": "user", "text": "I’ll think about it and let you know."}
+    ]
+  },
+  {
+    "conversation_id": "conv_020",
+    "messages": [
+      {"sender": "user", "text": "I made a payment but it still shows pending."},
+      {"sender": "agent", "text": "Can you share the transaction ID?"},
+      {"sender": "user", "text": "Yes, here it is: TXN89102."}
+    ]
+  },
+  {
+    "conversation_id": "conv_021",
+    "messages": [
+      {"sender": "user", "text": "I’d like to upgrade to the premium plan."},
+      {"sender": "agent", "text": "Sure, I’ll send you the link."},
+      {"sender": "user", "text": "Done, thanks!"}
+    ]
+  },
+  {
+    "conversation_id": "conv_022",
+    "messages": [
+      {"sender": "user", "text": "How soon can I get delivery for the sofa?"},
+      {"sender": "agent", "text": "Within 3–5 business days."},
+      {"sender": "user", "text": "That works, go ahead with the order."}
+    ]
+  },
+  {
+    "conversation_id": "conv_023",
+    "messages": [
+      {"sender": "user", "text": "I applied for a refund last week but haven’t heard back."},
+      {"sender": "agent", "text": "Let me check your request ID."},
+      {"sender": "user", "text": "Here it is: RF98213."}
+    ]
+  },
+  {
+    "conversation_id": "conv_024",
+    "messages": [
+      {"sender": "user", "text": "Hi, can you confirm if my booking for Saturday is still valid?"},
+      {"sender": "agent", "text": "Yes, your booking is confirmed."},
+      {"sender": "user", "text": "Great, thank you!"}
+    ]
+  },
+  {
+    "conversation_id": "conv_025",
+    "messages": [
+      {"sender": "user", "text": "I’m comparing Model X and Model Y, which one has better fuel economy?"},
+      {"sender": "agent", "text": "Model Y offers 20% better mileage."},
+      {"sender": "user", "text": "Thanks, that helps me decide."}
+    ]
+  }
+]
